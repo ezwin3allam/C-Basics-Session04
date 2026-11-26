@@ -1,0 +1,15 @@
+D:\route\C# Basics Session04\bin\Debug\net10.0\C# Basics Session04.exe
+D:\route\C# Basics Session04\bin\Debug\net10.0\C# Basics Session04.deps.json
+D:\route\C# Basics Session04\bin\Debug\net10.0\C# Basics Session04.runtimeconfig.json
+D:\route\C# Basics Session04\bin\Debug\net10.0\C# Basics Session04.dll
+D:\route\C# Basics Session04\bin\Debug\net10.0\C# Basics Session04.pdb
+D:\route\C# Basics Session04\obj\Debug\net10.0\C# Basics Session04.GeneratedMSBuildEditorConfig.editorconfig
+D:\route\C# Basics Session04\obj\Debug\net10.0\C# Basics Session04.AssemblyInfoInputs.cache
+D:\route\C# Basics Session04\obj\Debug\net10.0\C# Basics Session04.AssemblyInfo.cs
+D:\route\C# Basics Session04\obj\Debug\net10.0\C# Basics Session04.csproj.CoreCompileInputs.cache
+D:\route\C# Basics Session04\obj\Debug\net10.0\C# Basics Session04.dll
+D:\route\C# Basics Session04\obj\Debug\net10.0\refint\C# Basics Session04.dll
+D:\route\C# Basics Session04\obj\Debug\net10.0\C# Basics Session04.pdb
+D:\route\C# Basics Session04\obj\Debug\net10.0\C# Basics Session04.genruntimeconfig.cache
+D:\route\C# Basics Session04\obj\Debug\net10.0\ref\C# Basics Session04.dll
+D:\route\C# Basics Session04\obj\Debug\net10.0\C# Basic.E899E367.Up2Date
